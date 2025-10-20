@@ -16,7 +16,7 @@ Use the evaluation criteria below as guidance and inspiration. Each category is 
 
 | Criteria                | Description                                                                 | Weight |
 |------------------------|-----------------------------------------------------------------------------|--------|
-| Creativity & Innovation | Originality, inventiveness, and creative problem-solving                    | 15%    |
+| [Creativity & Innovation](#1--creativity--innovation-15) | Originality, inventiveness, and creative problem-solving                    | 15%    |
 | Technical Execution     | Functionality, scalability, user experience, and implementation quality     | 30%    |
 | Business Value & Impact | Real-world usefulness, marketability, and long-term adoption potential     | 40%    |
 | Presentation & Pitch    | Clarity, persuasiveness, and effectiveness of communication                | 10%    |
