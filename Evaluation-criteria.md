@@ -17,10 +17,10 @@ Use the evaluation criteria below as guidance and inspiration. Each category is 
 | Criteria                | Description                                                                 | Weight |
 |------------------------|-----------------------------------------------------------------------------|--------|
 | [Creativity & Innovation](#1--creativity--innovation-15) | Originality, inventiveness, and creative problem-solving                    | 15%    |
-| Technical Execution     | Functionality, scalability, user experience, and implementation quality     | 30%    |
-| Business Value & Impact | Real-world usefulness, marketability, and long-term adoption potential     | 40%    |
-| Presentation & Pitch    | Clarity, persuasiveness, and effectiveness of communication                | 10%    |
-| Alignment with Mission  | Reflects hackathon theme and Catholic digital mission                      | 5%     |
+| [Technical Execution](#2-%EF%B8%8F-technical-execution-30)     | Functionality, scalability, user experience, and implementation quality     | 30%    |
+| [Business Value & Impact](#3--business-value--impact-40-highest-weight) | Real-world usefulness, marketability, and long-term adoption potential     | 40%    |
+| [Presentation & Pitch](#4--presentation--pitch-10)    | Clarity, persuasiveness, and effectiveness of communication                | 10%    |
+| [Alignment with Mission](#5--alignment-with-mission-and-theme-5)  | Reflects hackathon theme and Catholic digital mission                      | 5%     |
 
 ---
 
